@@ -6,7 +6,7 @@
   "cargo": "MANTENEDOR",
   "admissao": "2025-10-29",
   "local_trabalho": "ITAMINAS",
-  "foto_path": "UPLOADS/FOTOS/foto_62_1790007545.png",
+  "foto_path": "UPLOADS/FOTOS/foto_51_1796221857.png",
   "senha_hash": null,
   "default_senha_hash": "387ff65f323408c45f0d3d7ddde07bd3428fbb3ff89df87a2099d921af5b360a",
   "contracheques": [
@@ -22,6 +22,19 @@
       "observacoes": "Upload em Lote Automatizado",
       "created_at": "2026-11-25 18:16:09",
       "arquivo_url": "UPLOADS/CONTRACHEQUES/62/2026_13_4e2199_HOLERITE_1__PARCELA_13__2026-RAIMUNDO.pdf"
+    },
+    {
+      "id": 1853,
+      "ano": 2026,
+      "mes": 11,
+      "competencia": "Novembro / 2026",
+      "nome_arquivo": "HOLERITE_11_2026-RAIMUNDO.pdf",
+      "tipo_arquivo": "application/pdf",
+      "tamanho_bytes": 8178,
+      "valor_liquido": 0.0,
+      "observacoes": "Upload em Lote Automatizado",
+      "created_at": "2026-12-07 16:25:05",
+      "arquivo_url": "UPLOADS/CONTRACHEQUES/62/2026_11_f6d5c6_HOLERITE_11_2026-RAIMUNDO.pdf"
     },
     {
       "id": 1714,

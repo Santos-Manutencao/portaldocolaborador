@@ -6,7 +6,7 @@
   "cargo": "ENCARREGADO",
   "admissao": "2024-02-21",
   "local_trabalho": "TSA",
-  "foto_path": "UPLOADS/FOTOS/foto_33_1790002303.jpg",
+  "foto_path": "UPLOADS/FOTOS/foto_27_1796220617.jpg",
   "senha_hash": null,
   "default_senha_hash": "d0ea2da15488de6e5243ab9051c75d2d81b18099120498402ec9f0149f3c400f",
   "contracheques": [
@@ -22,6 +22,19 @@
       "observacoes": "Upload em Lote Automatizado",
       "created_at": "2026-11-25 18:16:07",
       "arquivo_url": "UPLOADS/CONTRACHEQUES/33/2026_13_176a25_HOLERITE_1__PARCELA_13__2026-JOCIEL.pdf"
+    },
+    {
+      "id": 1828,
+      "ano": 2026,
+      "mes": 11,
+      "competencia": "Novembro / 2026",
+      "nome_arquivo": "HOLERITE_11_2026-JOCIEL.pdf",
+      "tipo_arquivo": "application/pdf",
+      "tamanho_bytes": 8415,
+      "valor_liquido": 0.0,
+      "observacoes": "Upload em Lote Automatizado",
+      "created_at": "2026-12-07 16:25:02",
+      "arquivo_url": "UPLOADS/CONTRACHEQUES/33/2026_11_131cca_HOLERITE_11_2026-JOCIEL.pdf"
     },
     {
       "id": 1688,

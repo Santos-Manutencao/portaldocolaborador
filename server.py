@@ -1646,11 +1646,21 @@ class SGPHandler(BaseHTTPRequestHandler):
                     self.send_json({'error': 'Acesso restrito. Faça login como administrador.'}, 401)
                     return
 
-            # Reimport from Excel
+            # Reimport from Excel (sincronização incremental segura)
             if path == '/api/reimportar':
-                import import_excel
-                import_excel.run_import()
-                self.send_json({'message': 'Importação concluída com sucesso!'})
+                try:
+                    import importlib
+                    import import_excel
+                    importlib.reload(import_excel)
+                    res = import_excel.run_import()
+                    if isinstance(res, dict) and res.get('error'):
+                        self.send_json({'error': res['error']}, 400)
+                        return
+                    self.send_json(res if isinstance(res, dict) else {'message': 'Sincronização concluída com sucesso!'})
+                except PermissionError:
+                    self.send_json({'error': 'A planilha FUNCIONARIOS.xlsx está aberta ou bloqueada no Excel. Feche a planilha e tente novamente.'}, 409)
+                except Exception as e:
+                    self.send_json({'error': f'Erro ao sincronizar planilha: {str(e)}'}, 500)
                 return
 
             # Sincronização com o Sistema Online (GitHub / Nuvem)

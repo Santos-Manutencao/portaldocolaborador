@@ -6,7 +6,7 @@
   "cargo": "SERVIÇOS GERAIS",
   "admissao": "2025-09-18",
   "local_trabalho": "CDA",
-  "foto_path": "UPLOADS/FOTOS/foto_3_1789668188.jpg",
+  "foto_path": "UPLOADS/FOTOS/foto_2_1796220339.jpg",
   "senha_hash": null,
   "default_senha_hash": "4ade0a8e259ffa9423e688f69b75cc9ed903e43ae5dfc226ed8cf13ce6131dba",
   "contracheques": [
@@ -22,6 +22,19 @@
       "observacoes": "Upload em Lote Automatizado",
       "created_at": "2026-11-25 18:16:05",
       "arquivo_url": "UPLOADS/CONTRACHEQUES/3/2026_13_3a7b08_HOLERITE_1__PARCELA_13__2026-ANA_PAULA.pdf"
+    },
+    {
+      "id": 1803,
+      "ano": 2026,
+      "mes": 11,
+      "competencia": "Novembro / 2026",
+      "nome_arquivo": "HOLERITE_11_2026-ANA PAULA.pdf",
+      "tipo_arquivo": "application/pdf",
+      "tamanho_bytes": 8531,
+      "valor_liquido": 0.0,
+      "observacoes": "Upload em Lote Automatizado",
+      "created_at": "2026-12-07 16:25:00",
+      "arquivo_url": "UPLOADS/CONTRACHEQUES/3/2026_11_c7e460_HOLERITE_11_2026-ANA_PAULA.pdf"
     },
     {
       "id": 1660,

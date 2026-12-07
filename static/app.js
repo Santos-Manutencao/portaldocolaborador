@@ -1717,9 +1717,23 @@ async function reimportarBase() {
     try {
         const res = await fetch('/api/reimportar', { method: 'POST' });
         const data = await res.json();
-        alert(data.message || 'Sincronização realizada com sucesso!');
+        if (!res.ok || data.error) {
+            alert(data.error || 'Erro ao sincronizar com a planilha.');
+            return;
+        }
+        let msg = data.message || 'Sincronização realizada com sucesso!';
+        if (data.detalhes_novos && data.detalhes_novos.length > 0) {
+            msg += '\n\nNovos colaboradores:\n- ' + data.detalhes_novos.slice(0, 10).join('\n- ');
+            if (data.detalhes_novos.length > 10) msg += `\n... e mais ${data.detalhes_novos.length - 10}`;
+        }
+        if (data.detalhes_atualizados && data.detalhes_atualizados.length > 0) {
+            msg += '\n\nAtualizados (salário/prêmio/cargo):\n- ' + data.detalhes_atualizados.slice(0, 10).join('\n- ');
+            if (data.detalhes_atualizados.length > 10) msg += `\n... e mais ${data.detalhes_atualizados.length - 10}`;
+        }
+        alert(msg);
         carregarStats();
         carregarFuncionarios();
+        if (typeof verificarStatusSyncOnline === 'function') verificarStatusSyncOnline();
     } catch (err) {
         console.error('Erro ao sincronizar:', err);
         alert('Erro ao tentar sincronizar com a planilha.');

@@ -6,7 +6,7 @@
   "cargo": "ELETRICISTA",
   "admissao": "2026-11-16",
   "local_trabalho": "CDA",
-  "foto_path": "UPLOADS/FOTOS/foto_FRANCISCO_FERREIRA_LIMA_FILHO_DE_OLIVEIRA_1795631368.jpg",
+  "foto_path": "UPLOADS/FOTOS/foto_17_1796220459.jpg",
   "senha_hash": null,
   "default_senha_hash": "7306e659edd60f85467f6f413c22384dcef28ef6d7f880ccfefa1b9a8a912f10",
   "contracheques": [
@@ -22,6 +22,19 @@
       "observacoes": "",
       "created_at": "2026-11-25 18:30:16",
       "arquivo_url": "UPLOADS/CONTRACHEQUES/156/2026_13_9a6cc2_HOLERITE_1__PARCELA_13__2026-FRANCISCO.pdf"
+    },
+    {
+      "id": 1818,
+      "ano": 2026,
+      "mes": 11,
+      "competencia": "Novembro / 2026",
+      "nome_arquivo": "HOLERITE_11_2026-FRANCISCO.pdf",
+      "tipo_arquivo": "application/pdf",
+      "tamanho_bytes": 7739,
+      "valor_liquido": 0.0,
+      "observacoes": "Upload em Lote Automatizado",
+      "created_at": "2026-12-07 16:25:02",
+      "arquivo_url": "UPLOADS/CONTRACHEQUES/156/2026_11_f6945b_HOLERITE_11_2026-FRANCISCO.pdf"
     }
   ]
 }
