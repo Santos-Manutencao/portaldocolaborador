@@ -9,5 +9,19 @@
   "foto_path": null,
   "senha_hash": null,
   "default_senha_hash": "c3173648799ba9a20fb2e51c768d4d0c8f11d362067c31b63cd5c0f190147ee0",
-  "contracheques": []
+  "contracheques": [
+    {
+      "id": 1926,
+      "ano": 2026,
+      "mes": 13,
+      "competencia": "13º Salário / 2026",
+      "nome_arquivo": "HOLERITE_2° PARCELA 13°_2026-RONALDO GOMES.pdf",
+      "tipo_arquivo": "application/pdf",
+      "tamanho_bytes": 7618,
+      "valor_liquido": 0.0,
+      "observacoes": "Upload em Lote Automatizado",
+      "created_at": "2026-12-17 19:04:22",
+      "arquivo_url": "UPLOADS/CONTRACHEQUES/101/2026_13_3d99ee_HOLERITE_2__PARCELA_13__2026-RONALDO_GOMES.pdf"
+    }
+  ]
 }
